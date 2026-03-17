@@ -1,6 +1,8 @@
 # MouseDrive V0.1-Alpha
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FToxpox%2FMouseDrive-old-cpp.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FToxpox%2FMouseDrive-old-cpp?ref=badge_shield)
 
+> [!WARNING]  
+> **This project is no longer maintained.** > The new and updated version is available at: [https://github.com/Toxpox/MouseDrive](https://github.com/Toxpox/MouseDrive)
 
 This directory contains the alpha build of **MouseDrive**, a Windows console utility that maps mouse movement and button events onto a virtual joystick exposed by the vJoy driver. The goal is to give racing simulators and other titles that only recognise joystick input a way to interpret mouse steering, throttle, and braking.
 
