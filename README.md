@@ -1,8 +1,10 @@
 # MouseDrive V0.1-Alpha
-[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FToxpox%2FMouseDrive-old-cpp.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FToxpox%2FMouseDrive-old-cpp?ref=badge_shield)
 
-> [!WARNING]  
-> **This project is no longer maintained.** > The new and updated version is available at: [https://github.com/Toxpox/MouseDrive](https://github.com/Toxpox/MouseDrive)
+> [!IMPORTANT]
+> **This C++ prototype is no longer maintained.**
+>
+> MouseDrive continues as a Rust application with a graphical interface, profiles and auto-update:
+> **[github.com/MouseDrive/MouseDrive](https://github.com/MouseDrive/MouseDrive)** · [Download the latest release](https://github.com/MouseDrive/MouseDrive/releases/latest)
 
 This directory contains the alpha build of **MouseDrive**, a Windows console utility that maps mouse movement and button events onto a virtual joystick exposed by the vJoy driver. The goal is to give racing simulators and other titles that only recognise joystick input a way to interpret mouse steering, throttle, and braking.
 
@@ -52,9 +54,7 @@ MouseDrive/
 ```
 
 ## Contributing
-- File issues with reproduction steps, OS version, and vJoy configuration details.
-- Fork and submit pull requests that keep changes focused; mention which roadmap item you are targeting.
-- Keep documentation in sync with the behaviour of `MouseDrive.cpp` when you add or adjust features.
+This repository is read-only. Please open issues, discussions and pull requests in the [new repository](https://github.com/MouseDrive/MouseDrive).
 
 ## Roadmap
 [ROADMAP.md](ROADMAP.md) 
@@ -62,9 +62,4 @@ MouseDrive/
 ## 📝 License
 
 Copyright © 2025 [Toxpox](https://github.com/Toxpox).<br/>
-This project is [MIT License](https://github.com/Toxpox/MouseDrive/blob/main/LICENSE) licensed.
-
-***
-
-
-[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FToxpox%2FMouseDrive-old-cpp.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FToxpox%2FMouseDrive-old-cpp?ref=badge_large)
+This project is [MIT License](LICENSE) licensed.
